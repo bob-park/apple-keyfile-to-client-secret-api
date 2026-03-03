@@ -1,0 +1,5 @@
+pyjwt
+fastapi
+uvicorn
+cryptography
+python-multipart
